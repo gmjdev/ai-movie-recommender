@@ -1,0 +1,23 @@
+{
+  "name": "media-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "dotenvx run -- nodemon --watch 'src/**/*.ts' --exec 'ts-node' src/index.ts",
+    "build": "tsc",
+    "serve-build": "node dist/index.js"
+  },
+  "author": "gm.jdev@gmail.com",
+  "license": "ISC",
+  "devDependencies": {
+    "@dotenvx/dotenvx": "^1.45.1",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.0.4",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}

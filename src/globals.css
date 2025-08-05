@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Your default theme */
+  --background: white;
+  --foreground: black;
+}
+
+[data-theme='dark'] {
+  --background: black;
+  --foreground: white;
+}
+
+.login-wrapper,.sign-in-wrapper {
+  height: calc(100vh - 125px);
+}
+
+.wrapper-chat {
+  height: calc(100vh - 225px);
+}
+
+.sign-in-wrapper {
+  height: calc(100vh - 175px);
+}
